@@ -18,9 +18,11 @@ Whether you're building your first experience or improving a large project, this
 
 ## Get the skill
 
-**[Download ABSOLUTE CRAFT V4](ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip)**
+**[⬇ Download ABSOLUTE CRAFT V4](ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip)**
 
 Download the ZIP, extract it, and install the skill in the skills folder used by your AI assistant.
+
+**[Need help installing? Read the quick installation guide.](docs/INSTALLATION.md)**
 
 ## How to use it
 
