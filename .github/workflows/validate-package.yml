@@ -1,0 +1,107 @@
+name: Validate skill package
+
+on:
+  push:
+    paths:
+      - "ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip"
+      - ".github/workflows/validate-package.yml"
+  pull_request:
+    paths:
+      - "ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip"
+      - ".github/workflows/validate-package.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify archive SHA-256 and ZIP integrity
+        env:
+          EXPECTED_SHA256: "b68e824adb7131de37d45d5f70f68d248ea67e746883854f5817c3b4e1bf102c"
+        run: |
+          python - <<'PY'
+          import hashlib
+          import os
+          import zipfile
+          from pathlib import Path
+
+          archive = Path("ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip")
+          actual = hashlib.sha256(archive.read_bytes()).hexdigest()
+          expected = os.environ["EXPECTED_SHA256"]
+          print(f"ZIP SHA-256: {actual}")
+          if actual != expected:
+              raise SystemExit("ZIP SHA-256 does not match the published V4.0.0 checksum")
+          with zipfile.ZipFile(archive) as zf:
+              bad = zf.testzip()
+              if bad:
+                  raise SystemExit(f"Corrupt ZIP member: {bad}")
+          print("ZIP integrity: OK")
+          PY
+
+      - name: Extract package
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          archive = Path("ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip")
+          with ZipFile(archive) as zf:
+              names = zf.namelist()
+              roots = {name.split("/", 1)[0] for name in names if "/" in name}
+              if roots != {"ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4"}:
+                  raise SystemExit(f"Unexpected archive roots: {roots}")
+              zf.extractall("package")
+          PY
+
+      - name: Verify package manifest
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+
+          root = Path("package/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4")
+          manifest = json.loads((root / "PACKAGE_MANIFEST.json").read_text(encoding="utf-8"))
+          if manifest.get("version") != "4.0.0":
+              raise SystemExit("Unexpected package version in manifest")
+          listed = set()
+          for item in manifest.get("files", []):
+              rel = Path(item["path"])
+              if rel.is_absolute() or ".." in rel.parts:
+                  raise SystemExit(f"Unsafe manifest path: {rel}")
+              target = root / rel
+              if not target.is_file():
+                  raise SystemExit(f"Missing manifest file: {rel}")
+              data = target.read_bytes()
+              if len(data) != item["bytes"]:
+                  raise SystemExit(f"Byte count mismatch: {rel}")
+              if hashlib.sha256(data).hexdigest() != item["sha256"]:
+                  raise SystemExit(f"SHA-256 mismatch: {rel}")
+              listed.add(rel.as_posix())
+          actual = {
+              p.relative_to(root).as_posix()
+              for p in root.rglob("*")
+              if p.is_file() and p.name != "PACKAGE_MANIFEST.json"
+          }
+          if listed != actual:
+              raise SystemExit(f"Manifest inventory mismatch; unlisted={sorted(actual-listed)}, missing={sorted(listed-actual)}")
+          print(f"Manifest verified: {len(listed)} files")
+          PY
+
+      - name: Run package validator
+        working-directory: package/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4
+        run: python scripts/validate_skill.py .
+
+      - name: Run unit tests
+        working-directory: package/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4
+        run: python -m unittest discover -s tests -v
