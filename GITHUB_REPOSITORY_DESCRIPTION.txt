@@ -1,1 +1,1 @@
-A production-minded AI skill for Roblox Studio: Luau engineering, professional bug hunting, code review, testing, security, Blender workflows, performance, and anti-AI-slop quality guidance.
+A production-minded multi-host Agent Skill for Roblox Studio: Luau engineering, professional bug hunting, code review, testing, security, Blender workflows, performance, and anti-AI-slop quality guidance.
