@@ -1,10 +1,22 @@
 # ROBLOX STUDIO — ABSOLUTE CRAFT
 
-**A production-minded AI skill for Roblox Studio and related creative workflows.**
+**A production-minded, multi-host Agent Skill for Roblox Studio and related creative workflows.**
 
 Community project · V4.0.0 · MIT License
 
-ABSOLUTE CRAFT is a structured skill package intended to help AI assistants support Roblox development with stronger engineering discipline, deliberate workflows, quality checks, and practical creative-production guidance.
+ABSOLUTE CRAFT is a structured skill package for AI assistants that support Roblox development with disciplined engineering, professional bug hunting, security review, testing, performance, Blender asset workflows, and anti-AI-slop quality standards.
+
+## Supported hosts
+
+The V4 package follows the common Agent Skills folder structure and is intended to be installable in:
+
+- **Google Antigravity**
+- **Claude Code**
+- **OpenAI Codex**
+
+See [PLATFORM_COMPATIBILITY.md](PLATFORM_COMPATIBILITY.md) for exact project/user installation paths, invocation syntax, and host-specific caveats.
+
+> Compatibility means the skill's folder format and instructions can be loaded by these hosts. It does not mean every host has the same tools, Roblox Studio connection, MCP integration, or verified runtime behavior.
 
 ## Core capabilities
 
@@ -18,17 +30,34 @@ ABSOLUTE CRAFT is a structured skill package intended to help AI assistants supp
 - Anti-AI-slop standards for coherent, intentional, polished results.
 - Intent interpretation and usage efficiency to reduce unnecessary rework.
 
-## Repository contents
+## Complete V4 package
 
-This repository currently contains the project overview, installation guide, changelog, V4.0.0 release notes, MIT license, and source/verification policy.
+Download the full package:
 
-**The complete V4 package archive is not yet published in this repository.** Do not treat these documentation files alone as an installable copy of the skill. The full package must include `SKILL.md`, `references/`, `examples/`, `scripts/`, and `PACKAGE_MANIFEST.json` in their original folder structure.
+[**ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip**](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/blob/main/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip)
 
-## Installation guide
+The archive contains:
 
-See [INSTALLATION.md](INSTALLATION.md). The full package should be installed as a complete folder, not as a standalone `SKILL.md`.
+- `SKILL.md` — main skill instructions.
+- `references/` — 20 detailed engineering, testing, bug-hunting, creative, security, Blender, and release references.
+- `examples/` — example prompts and workflow patterns.
+- `scripts/` — package validation utility.
+- `tests/` — package validation tests.
+- `PACKAGE_MANIFEST.json` — package inventory and integrity metadata.
 
-### Example activation request
+Keep the directory structure intact. Install the complete package, not just `SKILL.md`.
+
+## Installation
+
+1. Download and extract the complete ZIP.
+2. Rename the extracted folder to `roblox-studio-absolute-craft`.
+3. Place it in the skill directory for your host (Antigravity, Claude Code, or Codex).
+4. Refresh or restart the host if required.
+5. Explicitly invoke the skill and run the read-only installation audit.
+
+See [INSTALLATION.md](INSTALLATION.md) for step-by-step instructions.
+
+## Example activation request
 
 ```text
 Use ROBLOX STUDIO — ABSOLUTE CRAFT for this Roblox task.
@@ -36,8 +65,6 @@ Inspect the relevant project context first. State whether you are operating
 READ-ONLY, PLAN, CONTROLLED-EDIT, TEST, or RELEASE. Do not modify anything
 until the requested permission level is clear.
 ```
-
-Skill discovery and activation are controlled by the host application. Installing files does not guarantee automatic loading in every conversation.
 
 ## Safety and verification
 
@@ -50,13 +77,9 @@ Skill discovery and activation are controlled by the host application. Installin
 
 The package validator checks package structure and metadata. Passing validation does not prove every future generated script is bug-free or runtime-tested in every environment.
 
-## Compatibility
-
-Designed for skill-based AI workflows and intended for Antigravity. Skill paths and activation behavior can vary by host version and configuration. Follow the host's current documentation.
-
 ## Contributing
 
-Issues, reproducible bug reports, documentation improvements, and scoped pull requests are welcome. Include the package version, host version if known, reproduction steps, expected and actual behavior, and relevant logs with private information removed.
+Issues, reproducible bug reports, documentation improvements, and scoped pull requests are welcome. Include the package version, host/version, reproduction steps, expected and actual behavior, and relevant logs with private information removed.
 
 Do not include credentials, access tokens, private game files, or confidential project data.
 
@@ -66,4 +89,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Disclaimer
 
-This is a community-created skill resource. It is not an official Roblox product and is not affiliated with, endorsed by, or sponsored by Roblox Corporation, Google, or any host application. Roblox, Roblox Studio, Blender, and Antigravity are names of their respective owners.
+This is a community-created skill resource. It is not an official Roblox product and is not affiliated with, endorsed by, or sponsored by Roblox Corporation, Google, Anthropic, OpenAI, or any host application. Roblox, Roblox Studio, Blender, Antigravity, Claude, and Codex are names of their respective owners.
