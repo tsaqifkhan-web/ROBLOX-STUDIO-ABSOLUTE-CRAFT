@@ -12,7 +12,7 @@
 - [x] Trust and package verification boundaries documented.
 - [x] Bug report, feature request, and pull request templates added.
 - [x] SHA-256 calculated from the exact repository ZIP and published in verification docs.
-- [x] GitHub Actions package validation workflow committed; first hosted run still needs observation.
+- [x] GitHub Actions package validation workflow committed and first hosted run completed successfully.
 
 ## Remaining manual / GitHub-hosted tasks
 
@@ -20,7 +20,7 @@
 - [ ] Attach the V4 ZIP as an asset to the existing GitHub Release: https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/releases/tag/v4.0.0
 - [ ] Enable and verify GitHub private vulnerability reporting, if available in repository settings.
 - [ ] Review and enable appropriate GitHub security features (Dependabot alerts, secret scanning, and push protection) where available.
-- [ ] Observe a successful GitHub Actions run after the workflow is committed.
+- [x] Observe a successful GitHub Actions run after the workflow is committed (run #1, commit `debb68ff39f013f001d5f4f9608ca5251b365086`).
 - [ ] Run and document real installation tests on Antigravity, Claude Code, and Codex. Do not mark a platform tested without evidence.
 - [ ] Add genuine screenshots or a demo only after capturing real installation and usage.
 
