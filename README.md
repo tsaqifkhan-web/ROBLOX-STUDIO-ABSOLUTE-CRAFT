@@ -18,23 +18,15 @@ ABSOLUTE CRAFT is a structured skill package intended to help AI assistants supp
 - Anti-AI-slop standards for coherent, intentional, polished results.
 - Intent interpretation and usage efficiency to reduce unnecessary rework.
 
-## Package contents
+## Repository contents
 
-The complete V4 package is distributed as a ZIP archive in this repository. It includes:
+This repository currently contains the project overview, installation guide, changelog, V4.0.0 release notes, MIT license, and source/verification policy.
 
-- `SKILL.md` — main skill instructions.
-- `references/` — detailed engineering, testing, bug-hunting, creative, security, Blender, and release guidance.
-- `examples/` — example usage and workflow patterns.
-- `scripts/` — package validation utilities.
-- `PACKAGE_MANIFEST.json` — inventory and integrity metadata.
+**The complete V4 package archive is not yet published in this repository.** Do not treat these documentation files alone as an installable copy of the skill. The full package must include `SKILL.md`, `references/`, `examples/`, `scripts/`, and `PACKAGE_MANIFEST.json` in their original folder structure.
 
-Keep the directory structure intact. Install the complete package, not just `SKILL.md`.
+## Installation guide
 
-## Download and installation
-
-Download the complete package from [the V4 package archive](dist/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip), extract it, and place the complete skill folder in the skill directory recognized by your Antigravity installation. Ensure `SKILL.md` remains at the root of the extracted skill folder and keep `references/`, `examples/`, and `scripts/` beside it.
-
-See [INSTALLATION.md](INSTALLATION.md) for detailed steps and a read-only verification prompt.
+See [INSTALLATION.md](INSTALLATION.md). The full package should be installed as a complete folder, not as a standalone `SKILL.md`.
 
 ### Example activation request
 
