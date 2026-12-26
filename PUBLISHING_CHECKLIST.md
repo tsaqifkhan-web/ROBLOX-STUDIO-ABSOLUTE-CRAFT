@@ -11,15 +11,16 @@
 - [x] Platform test matrix published with unverified statuses clearly labeled.
 - [x] Trust and package verification boundaries documented.
 - [x] Bug report, feature request, and pull request templates added.
+- [x] SHA-256 calculated from the exact repository ZIP and published in verification docs.
+- [x] GitHub Actions package validation workflow committed; first hosted run still needs observation.
 
 ## Remaining manual / GitHub-hosted tasks
 
 - [ ] Set the repository's actual GitHub description and topics in repository settings. Suggested values are documented in GITHUB_REPOSITORY_DESCRIPTION.txt and GITHUB_TOPICS.txt.
 - [ ] Attach the V4 ZIP as an asset to the existing GitHub Release: https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/releases/tag/v4.0.0
-- [ ] Calculate SHA-256 from the exact release ZIP and publish it in the verification page or release notes.
 - [ ] Enable and verify GitHub private vulnerability reporting, if available in repository settings.
 - [ ] Review and enable appropriate GitHub security features (Dependabot alerts, secret scanning, and push protection) where available.
-- [ ] Add a CI workflow only after its commands are verified against the actual package layout.
+- [ ] Observe a successful GitHub Actions run after the workflow is committed.
 - [ ] Run and document real installation tests on Antigravity, Claude Code, and Codex. Do not mark a platform tested without evidence.
 - [ ] Add genuine screenshots or a demo only after capturing real installation and usage.
 
@@ -29,4 +30,4 @@ The documented folder locations and invocation patterns are format/path guidance
 
 ## Integrity boundary
 
-The Git blob SHA is not a SHA-256 checksum of the downloadable ZIP. Publish a checksum only after calculating it from the exact archive bytes.
+The SHA-256 in TRUST_AND_VERIFICATION.md applies to the exact V4.0.0 ZIP bytes in the repository root. Recalculate and update the checksum, workflow pin, and release asset whenever the archive is replaced.
