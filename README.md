@@ -36,21 +36,12 @@ Download the full package:
 
 [**ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip**](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/blob/main/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip)
 
-The archive contains:
-
-- `SKILL.md` — main skill instructions.
-- `references/` — 20 detailed engineering, testing, bug-hunting, creative, security, Blender, and release references.
-- `examples/` — example prompts and workflow patterns.
-- `scripts/` — package validation utility.
-- `tests/` — package validation tests.
-- `PACKAGE_MANIFEST.json` — package inventory and integrity metadata.
-
-Keep the directory structure intact. Install the complete package, not just `SKILL.md`.
+The archive contains SKILL.md, 20 reference documents, examples, a package validator, tests, and PACKAGE_MANIFEST.json. Keep the directory structure intact and install the complete package, not just SKILL.md.
 
 ## Installation
 
 1. Download and extract the complete ZIP.
-2. Rename the extracted folder to `roblox-studio-absolute-craft`.
+2. Rename the extracted folder to roblox-studio-absolute-craft.
 3. Place it in the skill directory for your host (Antigravity, Claude Code, or Codex).
 4. Refresh or restart the host if required.
 5. Explicitly invoke the skill and run the read-only installation audit.
@@ -77,11 +68,17 @@ until the requested permission level is clear.
 
 The package validator checks package structure and metadata. Passing validation does not prove every future generated script is bug-free or runtime-tested in every environment.
 
-## Contributing
+See [TRUST_AND_VERIFICATION.md](TRUST_AND_VERIFICATION.md) for integrity and validation boundaries, [PLATFORM_TEST_MATRIX.md](PLATFORM_TEST_MATRIX.md) for honest host test status, and [SECURITY.md](SECURITY.md) for vulnerability reporting.
 
-Issues, reproducible bug reports, documentation improvements, and scoped pull requests are welcome. Include the package version, host/version, reproduction steps, expected and actual behavior, and relevant logs with private information removed.
+## Community and support
 
-Do not include credentials, access tokens, private game files, or confidential project data.
+- [Contributing guide](CONTRIBUTING.md)
+- [Support and troubleshooting](SUPPORT.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Report a reproducible bug](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/issues/new?template=bug_report.md)
+- [Request a feature](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/issues/new?template=feature_request.md)
+
+When asking for help, include the package version, host/version, reproduction steps, expected and actual behavior, and sanitized logs. Never post credentials, access tokens, private game files, or confidential project data.
 
 ## License
 
