@@ -87,3 +87,14 @@ MIT. See [LICENSE](LICENSE).
 ## Disclaimer
 
 This is a community-created skill resource. It is not an official Roblox product and is not affiliated with, endorsed by, or sponsored by Roblox Corporation, Google, Anthropic, OpenAI, or any host application. Roblox, Roblox Studio, Blender, Antigravity, Claude, and Codex are names of their respective owners.
+
+
+### Published ZIP checksum (V4.0.0)
+
+SHA-256:
+
+```text
+b68e824adb7131de37d45d5f70f68d248ea67e746883854f5817c3b4e1bf102c
+```
+
+Verify the downloaded archive before extracting it. Instructions and validation limits are documented in [TRUST_AND_VERIFICATION.md](TRUST_AND_VERIFICATION.md).
