@@ -2,141 +2,107 @@
 
 # ROBLOX STUDIO — ABSOLUTE CRAFT
 
-### Build better Roblox experiences with a more capable AI development workflow.
+**Make your AI a more careful Roblox development partner.**
 
-A production-minded skill for AI assistants working on Roblox projects — covering Luau, gameplay systems, UI/UX, world building, debugging, security, optimization, and asset workflows.
+Plan, script, debug, polish, and improve Roblox projects with one structured AI skill.
 
-[![Version](https://img.shields.io/badge/version-V4.0.0-7c3aed?style=for-the-badge)](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/releases/tag/v4.0.0)
-[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)
-[![Platforms](https://img.shields.io/badge/AI_hosts-3-2563eb?style=for-the-badge)](#supported-ai-hosts)
+<a href="https://raw.githubusercontent.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/main/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip"><strong>⬇ DOWNLOAD FREE — ABSOLUTE CRAFT V4</strong></a>
 
 <br/>
 
-<a href="https://raw.githubusercontent.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/main/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip"><strong>⬇ DOWNLOAD ABSOLUTE CRAFT V4</strong></a>
-<br/>
-<sub>Download the complete ZIP package. Installation guide included below.</sub>
+[Version V4.0.0](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/releases/tag/v4.0.0) · [MIT License](LICENSE) · [Installation guide](docs/INSTALLATION.md)
 
 </div>
 
 ---
 
-## What is ABSOLUTE CRAFT?
+## What does it do?
 
-ABSOLUTE CRAFT gives your AI assistant a structured way to approach Roblox development. Instead of jumping straight into code, it encourages the AI to understand the project, plan focused changes, consider edge cases, and explain what it has and has not verified.
+It guides your AI through Roblox development — from understanding your project to planning improvements and reviewing the result.
 
-It is designed for creators who want more than a quick script: clearer engineering, more intentional design, safer systems, and a more polished player experience.
+- **Scripts:** Luau, gameplay systems, data, and multiplayer.
+- **Design:** UI, maps, models, lighting, animation, and effects.
+- **Quality:** debugging, security, performance, and anti-AI-slop standards.
 
-## What can it help you build?
+## How does it work?
 
-| Area | How it helps |
-|---|---|
-| **Luau engineering** | Structure scripts, improve maintainability, review types, and investigate errors. |
-| **Gameplay systems** | Design tools, combat, rounds, inventory, progression, saving, and multiplayer features. |
-| **UI / UX** | Plan readable, responsive interfaces with consistent visual language. |
-| **World building** | Improve maps, models, lighting, animation, audio, and effects. |
-| **Debugging** | Trace root causes, inspect edge cases, and consider regressions before and after changes. |
-| **Security** | Apply server-authoritative thinking and review remote-event and data boundaries. |
-| **Performance** | Identify likely bottlenecks and plan profiling and optimization. |
-| **Blender workflows** | Support asset preparation and integration into Roblox projects. |
-| **Visual quality** | Avoid generic, unfinished, inconsistent, or careless AI-generated results. |
+1. **Download** the ZIP and extract the complete skill folder.
+2. **Install** that folder in your AI tool's skills directory.
+3. **Invoke** ABSOLUTE CRAFT and give your AI a Roblox task.
 
-## Why use it instead of a one-line prompt?
+Your AI reads the skill instructions and uses the tools already available in your AI application. It helps guide the workflow; it does not add new tools by itself.
 
-A short prompt can ask an AI to make something. ABSOLUTE CRAFT gives it a broader working method:
+**Try this after installation:**
 
-- **Understand before changing:** inspect the existing project and its conventions first.
-- **Plan before implementing:** explain the intended approach and keep changes scoped.
-- **Think beyond the happy path:** consider invalid data, edge cases, lifecycle, networking, and failure states.
-- **Protect the project:** respect permissions and avoid destructive changes without approval.
-- **Review the result:** check related code and regressions where tools allow.
-- **Be honest about testing:** distinguish suggestions, static review, and actual runtime verification.
-- **Aim for intentional quality:** prioritize coherent design and finished details over generic output.
+```text
+Use ROBLOX STUDIO — ABSOLUTE CRAFT.
+Inspect my project first. Explain your plan.
+Do not change anything until I approve.
+```
 
-## Get started — 3 steps
+## Is it safe?
 
-**1. Download**
+**It does not automatically connect to or modify Roblox Studio.** It is an AI skill package, not an official Roblox plugin.
 
-<a href="https://raw.githubusercontent.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/main/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip"><strong>Download ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip</strong></a>
+Keep these points in mind:
 
-**2. Extract the complete package**
+- Installing it does not give the AI new permissions.
+- Any file or Studio actions depend on the tools and access you have already enabled in your AI application.
+- Review the package before installing, and approve changes before your AI makes them.
+- Never share passwords, API keys, or private credentials.
+- No AI skill can guarantee bug-free code or completely risk-free results.
 
-Extract the ZIP. Rename the extracted folder to `roblox-studio-absolute-craft`. Keep the folder structure intact — do not install only `SKILL.md`.
+For a cautious first use, ask your AI to perform a **READ-ONLY audit** before allowing edits.
 
-**3. Install it for your AI host**
+## Which AI tools can use it?
 
-| AI host | Project-level skill folder |
+Designed for skill-based workflows in:
+
+- Google Antigravity
+- Claude Code
+- OpenAI Codex
+
+Skill discovery and automatic activation depend on the AI application and its version. If it does not activate automatically, invoke it explicitly.
+
+## Install it
+
+| AI tool | Project skill folder |
 |---|---|
 | Google Antigravity | `.agents/skills/roblox-studio-absolute-craft/` |
 | Claude Code | `.claude/skills/roblox-studio-absolute-craft/` |
 | OpenAI Codex | `.agents/skills/roblox-studio-absolute-craft/` |
 
-For user-wide installation paths, Windows examples, activation commands, and a read-only installation audit, follow the **[complete installation guide](docs/INSTALLATION.md)**.
+**Important:** Install the complete extracted folder, not just `SKILL.md`.
 
-## Use it on your project
-
-After installation, explicitly invoke the skill and describe the task. For example:
-
-```text
-Use ROBLOX STUDIO — ABSOLUTE CRAFT for this project.
-
-First inspect the existing project and relevant scripts.
-Explain the plan before making changes.
-Do not modify anything until I approve the plan.
-```
-
-You can ask it to debug a system, review multiplayer security, design a shop interface, improve a map, or plan a new gameplay feature.
-
-## Supported AI hosts
-
-The package is designed for skill-based workflows in:
-
-- **Google Antigravity**
-- **Claude Code**
-- **OpenAI Codex**
-
-Compatibility refers to the documented skill-folder format and installation paths. Skill discovery, automatic activation, available tools, and behavior depend on the host application and its version. See **[platform compatibility details](docs/PLATFORM_COMPATIBILITY.md)**.
-
-## Frequently asked questions
+[Open the step-by-step installation guide](docs/INSTALLATION.md)
 
 <details>
-<summary><strong>Is ABSOLUTE CRAFT free?</strong></summary>
+<summary><strong>More questions</strong></summary>
 
-Yes. It is published under the MIT License. See [LICENSE](LICENSE) for the terms.
+**Is it free?**  
+Yes. It is released under the MIT License. Read [LICENSE](LICENSE).
+
+**Can I use it on an existing game?**  
+Yes. It is designed to help with new and existing Roblox projects. Ask the AI to inspect the project before suggesting changes.
+
+**Does it connect to Roblox Studio or MCP?**  
+No. Studio and MCP connections must be set up separately.
+
+**Will it always activate automatically?**  
+Not guaranteed. The AI application controls skill discovery and activation. Explicit invocation is the most reliable way to request it.
+
+**Does it guarantee professional results?**  
+No. It provides a structured workflow and quality standards. You still need to review and test the work.
+
+**Need help or found a problem?**  
+[Open a GitHub Issue](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/issues). Do not include secrets or private project data.
+
 </details>
 
 <details>
-<summary><strong>Does it work with an existing Roblox game?</strong></summary>
+<summary><strong>Project documentation</strong></summary>
 
-It is intended to assist with both new and existing projects. The AI should inspect the project's current structure and conventions before proposing changes.
-</details>
-
-<details>
-<summary><strong>Does it automatically activate every time?</strong></summary>
-
-Not necessarily. Skill discovery and automatic activation are controlled by the AI host. Explicitly invoke the skill when you want to ensure it is used.
-</details>
-
-<details>
-<summary><strong>Does installing it connect AI to Roblox Studio?</strong></summary>
-
-No. Installing the skill does not configure Roblox Studio MCP, connect a live Studio session, or grant additional tools or permissions. Those integrations must be configured separately.
-</details>
-
-<details>
-<summary><strong>Does it guarantee bug-free scripts or finished games?</strong></summary>
-
-No AI skill can guarantee that. ABSOLUTE CRAFT encourages review and testing, but generated code and project changes must still be checked in the target environment.
-</details>
-
-<details>
-<summary><strong>How do I report a problem or ask for help?</strong></summary>
-
-Visit [GitHub Issues](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/issues). Include the package version, AI host, reproduction steps, and sanitized error details. Never post passwords, API keys, or private project data.
-</details>
-
-## Project documents
-
-- [Installation guide](docs/INSTALLATION.md)
+- [Installation](docs/INSTALLATION.md)
 - [Platform compatibility](docs/PLATFORM_COMPATIBILITY.md)
 - [V4.0.0 release notes](docs/RELEASE_NOTES_v4.0.0.md)
 - [Security policy](docs/SECURITY.md)
@@ -144,18 +110,8 @@ Visit [GitHub Issues](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-C
 - [Changelog](docs/CHANGELOG.md)
 - [Contributing](docs/CONTRIBUTING.md)
 
-## Important limitations
-
-ABSOLUTE CRAFT is a community-made project. It is **not affiliated with or endorsed by Roblox, Google, Anthropic, or OpenAI**. It is an AI skill package, not a Roblox Studio plugin or executable. It does not automatically connect to Studio, grant permissions, or guarantee correct output.
-
-Always review proposed actions and test project changes yourself. Runtime verification should only be claimed when the relevant behavior was actually run and observed.
-
-## License
-
-MIT. You are free to use, adapt, and share this project under the terms in [LICENSE](LICENSE).
+</details>
 
 ---
 
-<div align="center">
-<sub>Made for creators who want to build Roblox experiences with care, clarity, and craft.</sub>
-</div>
+<sub>Community-made project. Not affiliated with or endorsed by Roblox, Google, Anthropic, or OpenAI. MIT License.</sub>
