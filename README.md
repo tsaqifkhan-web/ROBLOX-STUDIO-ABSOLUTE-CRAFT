@@ -50,6 +50,27 @@ Instead of rushing straight into code, it guides the AI to understand the task, 
 
 The goal is not to make every answer longer. It is to help the AI make more useful decisions before it changes things.
 
+## See the workflow in action
+
+**Example request:**
+
+```text
+Review my Roblox inventory system.
+Find likely bugs, security risks, and performance issues.
+Do not change any files yet.
+Explain the highest-risk findings and suggest a small, safe plan.
+```
+
+**What the skill is designed to guide the AI to do:**
+
+1. Inspect the relevant project files and existing inventory flow.
+2. Trace related scripts, RemoteEvents, data ownership, and failure cases.
+3. Report findings with evidence and explain uncertainty.
+4. Propose a focused implementation plan without changing anything.
+5. Wait for approval before authorized changes, then review the result.
+
+This is an example of the intended workflow, not a claim that this exact project was tested.
+
 ## Use less wasted AI usage
 
 AI usage is valuable. ABSOLUTE CRAFT is designed to help spend it on the work that matters.
@@ -104,6 +125,13 @@ You can inspect the project files and commit history before installing:
 - [Browse all source files](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT)
 - [Review the V4 release](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/releases/tag/v4.0.0)
 - [Read the security notes](docs/SECURITY.md)
+
+## If the skill does not activate
+
+- Check that the complete folder is installed in the correct location.
+- Start a new session or refresh the host's skill list.
+- Ask the host to list its available skills, then invoke `/roblox-studio-absolute-craft` (or `$roblox-studio-absolute-craft` in Codex).
+- If it still does not appear, check the [installation guide](docs/INSTALLATION.md), [platform compatibility notes](docs/PLATFORM_COMPATIBILITY.md), or [support guide](docs/SUPPORT.md).
 
 ## Made by one contributor. Open to inspection.
 
