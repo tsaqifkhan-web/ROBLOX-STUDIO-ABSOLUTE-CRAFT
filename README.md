@@ -2,50 +2,62 @@
 
 # ROBLOX STUDIO — ABSOLUTE CRAFT
 
-### Better thinking. Better builds. Fewer avoidable mistakes.
+### Think better. Build better. Catch more before it ships.
 
-A practical AI skill for building, improving, and reviewing Roblox projects.
+A focused AI skill for planning, building, and reviewing Roblox projects.
 
-<a href="https://raw.githubusercontent.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/main/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip"><strong>⬇ DOWNLOAD V4 — FREE</strong></a>
-
-<br/>
-
-[Get started](#get-started) · [What it does](#what-it-does) · [Trust & safety](#trust--safety) · [Full guides](#go-deeper)
+<a href="https://raw.githubusercontent.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/main/ROBLOX_STUDIO_ABSOLUTE_CRAFT_v4.zip"><strong>⬇ GET V4 — FREE</strong></a>
 
 <br/>
 
-![Version](https://img.shields.io/badge/version-V4.0.0-7c3aed?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square)
-![AI tools](https://img.shields.io/badge/AI_tools-Antigravity%20%7C%20Claude%20%7C%20Codex-2563eb?style=flat-square)
+[Before / After](#before--after) · [Get started](#get-started) · [Trust & safety](#trust--safety) · [Full documentation](#full-documentation)
+
+<br/>
+
+![Version](https://img.shields.io/badge/VERSION-4.0.0-7c3aed?style=flat-square)
+![License](https://img.shields.io/badge/LICENSE-MIT-16a34a?style=flat-square)
+![AI tools](https://img.shields.io/badge/AI_TOOLS-Antigravity%20%7C%20Claude%20%7C%20Codex-2563eb?style=flat-square)
 
 </div>
 
 ---
 
-## What it does
+## Before / After
 
-**It helps your AI think through the work before changing your game.**
+**Same developer. Same project. A more deliberate AI workflow.**
 
-| Common problem | A better workflow |
+| BEFORE · Without the skill | AFTER · With the skill |
 |---|---|
-| Rushed or fragile scripts | Plan, inspect, and review Luau code |
-| Remote and data security gaps | Check server authority and trust boundaries |
-| Features that break in real gameplay | Consider edge cases and multiplayer |
-| Code that does not fit your project | Understand existing structure first |
-| Lag, bugs, and messy systems | Review performance and maintainability |
-| UI that misses the brief | Define the target and check the details |
+| AI starts coding from a short request | AI clarifies the goal and checks project context |
+| Existing code may be overlooked | Project structure and conventions are considered first |
+| Security risks may go unnoticed | Server authority and remote boundaries are reviewed |
+| Edge cases are easy to miss | Failure states and multiplayer behavior are considered |
+| Changes can become hard to maintain | Readability, performance, and regression risks are reviewed |
+| You may not know what was actually tested | The AI should state what it checked and what remains untested |
 
-For scripting, gameplay, UI/UX, world building, debugging, security, optimization, and asset workflows.
+### What can we measure today?
 
-**Not magic. A more disciplined way to work with AI.**
+| Verifiable project scope | Current count |
+|---|---:|
+| Workflow stages: Understand, Plan, Build, Review | **4** |
+| AI tools the project is designed for | **3** |
+| Development areas highlighted on this page | **6** |
+
+**Important:** These are counts of documented features and scope — not proof of better results. We do not yet have a controlled test comparing the same Roblox tasks with and without the skill. So we will not invent accuracy rates, time savings, bug reductions, or improvement percentages.
+
+Want real performance statistics? The next step is to publish repeatable test tasks, test conditions, raw results, and limitations. That is how numbers earn trust.
+
+## What it helps with
+
+Luau scripting · Gameplay systems · UI/UX · World building · Debugging · Security · Optimization · Asset workflows.
+
+**It does not guarantee perfect code. It gives your AI a clearer process to follow.**
 
 ## Get started
 
-<ol>
-<li><strong>Download</strong> the V4 ZIP.</li>
-<li><strong>Extract</strong> the full folder. Keep its structure.</li>
-<li><strong>Install</strong> it in your AI tool's skills directory.</li>
-</ol>
+1. **Download** the V4 ZIP.
+2. **Extract** the complete folder. Keep its structure.
+3. **Install** it in your AI tool's skills directory.
 
 | AI tool | Skill folder |
 |---|---|
@@ -53,9 +65,9 @@ For scripting, gameplay, UI/UX, world building, debugging, security, optimizatio
 | Claude Code | `.claude/skills/roblox-studio-absolute-craft/` |
 | OpenAI Codex | `.agents/skills/roblox-studio-absolute-craft/` |
 
-[Read the short installation guide →](docs/INSTALLATION.md)
+[Open the installation guide →](docs/INSTALLATION.md)
 
-**First prompt to try:**
+**Try this first — safely:**
 
 ```text
 Use ROBLOX STUDIO — ABSOLUTE CRAFT.
@@ -67,56 +79,53 @@ Show me your findings first.
 
 ## Trust & safety
 
-**Know what you are installing.**
+**No hype. Know what you install.**
 
-- This is an **AI skill package** — not a Roblox plugin, installer, or executable app.
-- Downloading or extracting it does not connect to your Roblox account or edit your game.
-- It does not enable Studio access, MCP, or extra permissions.
-- File access depends on the AI tool and permissions you configure.
-- You should never need to provide your Roblox password, cookies, or account credentials.
-- Start read-only. Review proposed actions before approving changes.
+- An AI skill package — **not** a Roblox plugin, installer, or executable app.
+- It does not automatically connect to your Roblox account or change your game.
+- It does not grant Studio access, MCP access, or extra permissions.
+- Access depends on the AI tool and permissions you configure.
+- Never share your Roblox password, cookies, or private keys.
 
-**Is it virus-free?** We will not claim 100% safety or pretend this is an independent antivirus certification. Scan the ZIP with your own security software and review its contents before use.
+**Is it 100% virus-free?** We cannot honestly guarantee that. The package has not been independently certified as malware-free. Scan the ZIP with your security software and review its contents before installing.
 
 [Read the security notes →](docs/SECURITY.md)
 
-## Built by a small team? No — one contributor.
+## Made by one contributor. Open to inspection.
 
-This project currently has **one listed contributor**. We want to be clear about that.
+This project currently has **one listed contributor** and uses AI-assisted development. AI can help create and review work, but AI output is not independent verification. The project has not had an independent security audit.
 
-The project uses AI-assisted development. AI can help draft, inspect, and improve work, but AI output is not independent proof of quality. The maintainer is responsible for project decisions and releases. This project has **not** been independently security-audited.
+Trust should come from evidence, not big promises:
 
-You do not have to trust a slogan. Check the work yourself:
-
-- [Browse the source code](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT)
-- [See the commit history](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/commits/main/)
+- [Read the source](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT)
+- [Review every commit](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/commits/main/)
 - [Inspect the V4 release](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/releases/tag/v4.0.0)
-- [Ask a question or report an issue](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/issues)
+- [Report a problem](https://github.com/tsaqifkhan-web/ROBLOX-STUDIO-ABSOLUTE-CRAFT/issues)
 
-**Open source means you can inspect it, question it, and help improve it.**
+**You are welcome to inspect it, question it, and help make it better.**
 
-## Go deeper
+## Full documentation
 
 <details>
-<summary><strong>How does the workflow work?</strong></summary>
+<summary><strong>How the workflow works</strong></summary>
 
 **Understand → Plan → Build with approval → Review**
 
-The skill guides the AI to understand the request and project, identify risks, plan the work, and review the result. Actual actions depend on the tools and permissions available in your AI application.
+The skill guides the AI through these stages. Actual actions depend on the tools and permissions available in your AI application.
 
-[Read the full workflow and skill documentation](docs/)
+[Explore the project documentation](docs/)
 </details>
 
 <details>
-<summary><strong>Supported AI tools</strong></summary>
+<summary><strong>AI tool compatibility</strong></summary>
 
-Designed for skill-based workflows with Antigravity, Claude Code, and OpenAI Codex. Automatic discovery and activation depend on each host's version and configuration. If needed, ask your AI tool to use the skill by name.
+Designed for skill-based workflows with Antigravity, Claude Code, and OpenAI Codex. Automatic discovery and activation depend on the host app and its version. You can ask your AI tool to use the skill by name.
 
-[Read platform compatibility](docs/PLATFORM_COMPATIBILITY.md)
+[Platform compatibility](docs/PLATFORM_COMPATIBILITY.md)
 </details>
 
 <details>
-<summary><strong>More project documents</strong></summary>
+<summary><strong>Project resources</strong></summary>
 
 - [V4.0.0 release notes](docs/RELEASE_NOTES_v4.0.0.md)
 - [Changelog](docs/CHANGELOG.md)
@@ -129,7 +138,7 @@ Designed for skill-based workflows with Antigravity, Claude Code, and OpenAI Cod
 
 <div align="center">
 
-### Think clearly. Build carefully. Review honestly.
+### Build with care. Check the work. Earn the trust.
 
 <sub>Community-made. Not affiliated with or endorsed by Roblox, Google, Anthropic, or OpenAI.</sub>
 
